@@ -93,7 +93,6 @@ var stops = [
   // X. Kathmandu
   { lat: 27.7172, lng: 85.3240, name: 'Kathmandu', sub: 'Threshold · Nepal · 1,400 m', ch: 'X', target: 'ch10' },
   // XI. Lhasa and Everest
-  { lat: 30.5728, lng: 104.0668, name: 'Chengdu', sub: 'Tibet permit pick-up · flight from Kathmandu', ch: '', target: 'ch11' , mode: 'flight' },
   { lat: 29.6500, lng: 91.1000, name: 'Lhasa', sub: 'The holy city · 3,656 m', ch: 'XI', target: 'ch11' , mode: 'flight' },
   { lat: 29.0000, lng: 90.6000, name: 'Yamdrok Lake', sub: 'Sacred lake · Karo La', ch: '', target: 'ch11' },
   { lat: 28.9108, lng: 89.6000, name: 'Gyantse', sub: 'Kumbum Stupa', ch: '', target: 'ch11' },
@@ -107,8 +106,9 @@ var stops = [
   { lat: 36.6200, lng: 101.7770, name: 'Xining', sub: 'Gateway to the Silk Road', ch: '', target: 'ch13' },
   { lat: 38.9260, lng: 100.4500, name: 'Zhangye', sub: 'Rainbow Danxia', ch: 'XIII', target: 'ch13' },
   { lat: 39.7700, lng: 98.2900, name: 'Jiayuguan', sub: 'End of the Great Wall', ch: '', target: 'ch13' },
+  { lat: 22.3193, lng: 114.1694, name: 'Hong Kong', sub: 'Visa-free reset · 3–4 days', ch: '', target: 'ch13' , mode: 'flight' },
   // XIV. Dunhuang
-  { lat: 40.1420, lng: 94.6620, name: 'Dunhuang', sub: 'Mogao Caves · Crescent Lake', ch: 'XIV', target: 'ch14' },
+  { lat: 40.1420, lng: 94.6620, name: 'Dunhuang', sub: 'Mogao Caves · Crescent Lake', ch: 'XIV', target: 'ch14' , mode: 'flight' },
   // XV. Turpan & Urumqi
   { lat: 42.9476, lng: 89.1896, name: 'Turpan', sub: 'Oasis of fire · −154 m', ch: 'XV', target: 'ch15' },
   // XVI. Kashgar
@@ -392,11 +392,11 @@ function initElevation() {
     { name: 'Varanasi', alt: 80, day: 87 }, { name: 'Rishikesh', alt: 340, day: 94 }, { name: 'Amritsar', alt: 234, day: 100 },
     { name: 'Tapovan', alt: 350, day: 104 }, { name: 'Tapovan', alt: 350, day: 125 },
     { name: 'Kathmandu', alt: 1400, day: 126 }, { name: 'Kathmandu', alt: 1400, day: 132 },
-    { name: 'Chengdu', alt: 500, day: 133 }, { name: 'Lhasa', alt: 3656, day: 134 }, { name: 'Lhasa', alt: 3656, day: 138 },
+    { name: 'Lhasa', alt: 3656, day: 133 }, { name: 'Lhasa', alt: 3656, day: 138 },
     { name: 'Yamdrok Lake', alt: 4441, day: 139 }, { name: 'Gyantse', alt: 4040, day: 140 }, { name: 'Shigatse', alt: 3840, day: 141 },
     { name: 'Rongbuk', alt: 5000, day: 143 }, { name: 'Shigatse', alt: 3840, day: 145 }, { name: 'Lhasa', alt: 3656, day: 147 },
     { name: 'Tanggula Pass', alt: 5072, day: 149 }, { name: 'Xining', alt: 2275, day: 150 },
-    { name: 'Zhangye', alt: 1474, day: 155 }, { name: 'Jiayuguan', alt: 1735, day: 160 }, { name: 'Dunhuang', alt: 1139, day: 163 },
+    { name: 'Zhangye', alt: 1474, day: 155 }, { name: 'Jiayuguan', alt: 1735, day: 160 }, { name: 'Hong Kong', alt: 0, day: 161 }, { name: 'Dunhuang', alt: 1139, day: 163 },
     { name: 'Turpan', alt: -154, day: 168 }, { name: 'Ürümqi', alt: 800, day: 173 }, { name: 'Kashgar', alt: 1289, day: 177 },
     { name: 'Karakul Lake', alt: 3600, day: 180 }, { name: 'Kashgar', alt: 1289, day: 182 },
     { name: 'Irkeshtam Pass', alt: 3005, day: 184 }, { name: 'Sary-Tash', alt: 3170, day: 185 }, { name: 'Osh', alt: 960, day: 186 },
